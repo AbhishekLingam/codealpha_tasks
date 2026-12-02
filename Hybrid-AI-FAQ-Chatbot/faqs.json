@@ -1,0 +1,62 @@
+[
+    {
+        "question": "Hello",
+        "answer": "Hello! How can I help you today?"
+    },
+    {
+        "question": "What is your name?",
+        "answer": "I am an AI FAQ Chatbot."
+    },
+    {
+        "question": "What can you do?",
+        "answer": "I can answer frequently asked questions."
+    },
+    {
+        "question": "How do I create an account?",
+        "answer": "Click Sign Up and enter your details."
+    },
+    {
+        "question": "How can I reset my password?",
+        "answer": "Click Forgot Password and follow the instructions."
+    },
+    {
+        "question": "How do I contact customer support?",
+        "answer": "Visit the Contact Us section."
+    },
+    {
+        "question": "Is this service free?",
+        "answer": "Yes, our basic service is free."
+    },
+    {
+        "question": "What are your working hours?",
+        "answer": "I am available 24/7."
+    },
+    {
+        "question": "How do I update my profile?",
+        "answer": "Go to account settings and select Edit Profile."
+    },
+    {
+        "question": "What is artificial intelligence?",
+        "answer": "AI enables machines to perform tasks requiring human intelligence."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine learning enables computers to learn from data."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "Natural Language Processing helps computers understand human language."
+    },
+    {
+        "question": "Thank you",
+        "answer": "You are welcome!"
+    },
+    {
+        "question": "Goodbye",
+        "answer": "Goodbye! Have a great day."
+    }
+]
